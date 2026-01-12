@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project3</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light px-3 fixed-top" style="background-color:#e5e5e5;">
+                <div class="container-fluid">
+                    <img src="images/1.jpg" alt="PHOTO" width="190px" height="60px">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="margin-left: 15px;">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">About Us</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                   Furniture
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">LIVING ROOM SOFA</a></li>
+                                    <li><a class="dropdown-item" href="#">DINING TABLE</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="#">MODERN BEDROOM</a></li>
+                                    <li><a class="dropdown-item" href="#">MORE</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Contact</a>
+                            </li>
+                        </ul>
+                        <form class="d-flex">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                            <button class="btn btn- me-2" type="submit"style="background-color:#5a6670;color:white">Search</button>
+                            <button class="btn btn-outline" data-bs-toggle="modal" data-bs-target="#loginModal"
+                                type="button"style="background-color:#5a6670;color:white">Login</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+            <div class="modal fade" id="loginModal" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title">Log in</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Email
+                                    address</label>
+                                <input type="email" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="Enter your email">
+                            </div>
+                            <div class="mb-3">
+                                <label for="exampleFormControlInput1" class="form-label">Password</label>
+                                <input type="password" class="form-control" id="exampleFormControlInput1"
+                                    placeholder="****">
+                            </div>
+                            <input type="checkbox"> Remember me
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-w-100" data-bs-dismiss="modal" style="background-color: #5a6670; color: rgb(255, 255, 255);">Log in</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" style="height: 100vh;">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="images/2.jpg" class="d-block w-100 h-100" alt="photo">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">LIVING ROOM SOFA</h4>
+                            <p class="fs-6 fs-md-5">Designed for comfort and durability, this sofa set adds a touch of luxury to your living space.</p>
+                            <button class="btn me-2 text-light" style="border: 1px solid rgb(226, 165, 65);">Call Us</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="images/4.jpg" class="d-block w-100 h-100" alt="photo">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">DINING TABLE</h4>
+                            <p class="fs-6 fs-md-5">This dining table combines timeless design, creating the perfect setting for family meals.</p>
+                            <button class="btn me-2 text-light" style="border: 1px solid rgb(226, 165, 65);">Call Us</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="images/9.jpg" class="d-block w-100 h-100" alt="photo">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">MODERN LIVING ROOM SET</h4>
+                            <p class="fs-6 fs-md-5">Crafted with quality materials, two sofas, and a refined design for a cozy yet elegant living space.</p>
+                            <button class="btn me-2 text-light" style="border: 1px solid rgb(226, 165, 65);">Call Us</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="images/6.jpg" class="d-block w-100 h-100" alt="photo">
+                    <div class="carousel-caption d-block">
+                        <div class="overlay w-75 mx-auto rounded p-3 border border-light"
+                            style="background-color: rgba(43, 43, 43, 0.664);">
+                            <h4 class="fs-5 fs-md-3">MODERN BEDROOM</h4>
+                            <p class="fs-6 fs-md-5">Designed with quality materials and a modern touch to ensure comfort and long-lasting durability.</p>
+                            <button class="btn me-2 text-light"  style="border: 1px solid rgb(226, 165, 65);">Call Us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true" style="background-color: rgb(107, 102, 102);"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"style="background-color: rgb(97, 96, 96);"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div
+            class="d-flex flex-column position-fixed top-50 end-0 translate-middle-y me-2 gap-3 social-icons opacity-50">
+            <a href="#" class="text-warning"><i class="fab fa-facebook-square fa-2x " style="color:rgb(226, 165, 65);"></i></a>
+            <a href="#" class="text-warning"><i class="fab fa-twitter-square  fa-2x" style="color:rgb(226, 165, 65);" ></i></a>
+            <a href="#" class="text-warning"><i class="fab fa-whatsapp-square  fa-2x"  style="color:rgb(226, 165, 65);"></i></a>
+            <a href="#" class="text-warning"><i class="fab fa-instagram-square  fa-2x" style="color:rgb(226, 165, 65);"></i></a>
+            <a href="#" class="text-warning"><i class="fab fa-linkedin  fa-2x"  style="color:rgb(226, 165, 65);"></i></a>
+        </div>
+    </main>
+    <section>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top, rgb(231, 230, 230), rgb(203, 203, 203));">
+            <h3 style="color: rgb(187, 142, 69);";><b>Welcome</b></h3>
+            <p class="text-secondary">Welcome to Furniture— step into a world of modern furniture crafted with care, precision, and premium materials. Whether you’re looking for a stylish sofa set, an elegant dining table, or a cozy bedroom design, we redefine home living by combining comfort, quality, and timeless elegance. Relax, feel at home, and let us help you create a space that truly reflects your lifestyle. </p>
+            <button type="button" class="btn btn-text-light" style= "background: rgb(185, 140, 77); color: #e5e5e5;">Learn More</button>
+        </div>
+        <hr>
+        <div class="container-fluid rounded p-5 " style="background-color: rgb(218, 216, 216) ;">
+            <h3 class="text-light  text-center "><i><b style="color:rgb(69, 67, 67);" >Our Most Popular Furniture Pieces</b></i></h3>
+        </div>
+        <div class="accordion mt-4" id="accordionExample">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed text-secondary shadow-none border-bottom border-secondary"
+                        style="background-color: rgb(215, 215, 215);" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne"> Modern Living Room Set</button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse " aria-labelledby="headingOne"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body"> This modern living room set is designed to combine comfort and elegance. Featuring high-quality materials and a refined finish, it creates a welcoming atmosphere perfect for relaxing or entertaining guests.
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button
+                        class="accordion-button collapsed text-secondary shadow-none  border-bottom border-secondary"
+                        style="background-color: rgb(215, 215, 215);" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Elegant Dining Table
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" a mria-labelledby="headingTwo"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">Crafted with durability and timeless style in mind, this dining table brings warmth and sophistication to your dining space. Its balanced design makes it ideal for both everyday meals and special gatherings
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed text-secondary shadow-none border-bottom border-secondary"
+                        style="background-color: rgb(215, 215, 215);" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Luxury Bedroom Set
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        This bedroom set offers a peaceful blend of comfort and modern design. With carefully selected materials and thoughtful details, it transforms your bedroom into a calm and stylish retreat.
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+    </section>
+    <section>
+        <div class="container-fluid rounded p-4 " style="background-color:  rgb(218, 216, 216) ;">
+            <h3 class="text-light  text-center"><i><b style="color:rgb(69, 67, 67);" >Translate from Arabic to English</b></i></h3>
+        </div>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top,rgb(201, 196, 195), rgb(203, 203, 203));">
+            <span class="text-light fs-4"><b>Write And Translate</b></span>
+            <span class="fs-4" style="color: rgb(187, 142, 69);"><b>&nbsp Press Here</b></span><br>
+        
+            <button type="button" class="btn btn-text-light copyBtn" data-bs-toggle="modal" data-bs-target="#myModal1"style= "background: rgb(185, 140, 77); color: #e5e5e5;" >
+                Copy
+            </button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel d-none">Copied!</span>
+        
+            <br><br>
+            <div class="modal fade" id="myModal1" tabindex="-1" aria-labelledby="myModalLabel1" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom">
+                            <h5 class="modal-title text"><i style="color: rgb(187, 142, 69);">Restaurant</i></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            the message copied
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+
+        <div class="container-fluid rounded p-4 " style="background-color: rgb(218, 216, 216) ; ">
+            <h3 class="text-light  text-center"><i><b style="color:rgb(69, 67, 67);">Translate from Arabic to Frensh</b></i></h3>
+        </div>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top,rgb(201, 196, 195), rgb(203, 203, 203));">
+            <span class="text-light fs-4"><b>Write And Translate</b></span>
+            <span class="fs-4" style="color: rgb(187, 142, 69);"><b>&nbsp Press Here</b></span><br>
+        
+            <button type="button" class="btn btn-text-light copyBtn" data-bs-toggle="modal" data-bs-target="#myModal1"style= "background: rgb(185, 140, 77); color: #e5e5e5;" >
+                Copy
+            </button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel d-none">Copied!</span>
+        
+            <br><br>
+            <div class="modal fade" id="myModal1" tabindex="-1" aria-labelledby="myModalLabel1" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom">
+                            <h5 class="modal-title text"><i style="color: rgb(187, 142, 69);" >Restaurant</i></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            the message copied
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+
+        <div class="container-fluid rounded p-4 " style="background-color:rgb(218, 216, 216) ; ">
+            <h3 class="text-light  text-center"><i><b style="color:rgb(69, 67, 67);">Translate from Arabic to German</b></i></h3>
+        </div>
+        <div class="container-fluid rounded p-3" style="background: linear-gradient(to top,rgb(201, 196, 195), rgb(203, 203, 203) );">
+            <span class="text-light fs-4"><b>Write And Translate</b></span>
+            <span class="fs-4"style="color: rgb(187, 142, 69);" ><b>&nbsp Press Here</b></span><br>
+        
+            <button type="button" class="btn btn-text-light copyBtn" data-bs-toggle="modal" data-bs-target="#myModal1" style= "background: rgb(185, 140, 77); color: #e5e5e5;">
+                Copy
+            </button>
+            <span class="badge rounded-pill bg-secondary ms-2 copiedLabel d-none">Copied!</span>
+        
+            <br><br>
+            <div class="modal fade" id="myModal1" tabindex="-1" aria-labelledby="myModalLabel1" aria-hidden="true">
+                <div class="modal-dialog mt-5">
+                    <div class="modal-content">
+                        <div class="modal-header border-bottom">
+                            <h5 class="modal-title text"><i style="color: rgb(187, 142, 69);" >Restaurant</i></h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            the message copied
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-dark" data-bs-dismiss="modal">Ok</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <textarea class="rounded mt-2 w-100 p-2" style="height: 150px;" placeholder="translate:"></textarea>
+        </div>
+        <hr>
+    </section>
+    <section>
+        <div class="container-fluid"
+            style="background-image: url(images/11.jpg); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid rounded p-4 mt-5" style="background-color:rgb(218, 216, 216) ;">
+            <h3 class="text-light  text-center"><i><b style="color:rgb(69, 67, 67);">Our Most Popular Furniture</b></i></h3>
+        </div>
+        <div class="container my-5">
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/15.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Modern Living Room Set</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;">SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                               A sleek two-sofa living room set combining comfort and modern elegance for relaxing.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/13.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Elegant Dining Table</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;" >SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                            A durable dining table with timeless design, perfect for family meals and special gathering.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/16.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Luxury Bedroom Set</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;">SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                              A cozy and stylish bedroom set, crafted for ultimate comfort and relaxation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-4 justify-content-center">
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/18.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Comfortable Armchair</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4"style= "background: rgb(185, 140, 77); color: #e5e5e5;" >SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                              A plush armchair that adds both comfort and style to any corner of your home.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/19.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Modern Coffee Table</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;" >SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                             A minimalist coffee table designed to complement your living space and provide functionality.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 col-10">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/20.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Stylish TV Stand</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;">SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                               A contemporary TV stand that combines storag and elegance for your entertainment area.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-5 mt-4 justify-content-center">
+                <div class="col-sm-4 col-10 mb-5">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/21.jpg" class="card-img-top" alt="photo" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Cozy Sofa Bed</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;">SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                               A versatile sofa bed offering comfort for both sitting and sleeping, ideal for gues.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-4 col-10 mb-5">
+                    <div class="card h-100 special-card" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                        <div class="p-2">
+                            <img src="images/22.jpg" class="card-img-top" alt="phoho" style="height: 250px;">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title" style="color: slategray;"><b><i>Decorative Bookshelf</i></b></h5>
+                            <div class="d-flex">
+                                <a href="#" class="btn text-light d-inline-block ms-auto px-4" style= "background: rgb(185, 140, 77); color: #e5e5e5;">SHOW</a>
+                            </div>
+                            <p class="card-text mt-2">
+                           A stylish bookshelf to organize your books and showcase decorative items elegant.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container-fluid"
+            style="background-image: url(images/11.jpg); height: 350px; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;">
+        </div>
+        <hr>
+    </section>
+    <section>
+        <div class="container-fluid rounded py-4 " style="background-color:rgb(218, 216, 216) ;">
+            <h3 class="text-light  text-center"><i><b style="color:rgb(69, 67, 67);">Thanks For</b></i></h3>
+        </div>
+        <div class="container 5  px-5 " style="margin-top: 80px;">
+            <div class="row justify-content-center" style="gap: 50px;">
+                <div class="col-sm-3 col-8">
+                    <div class="card bg-dark text-white custom-card" style="height: 250px;border-radius: 20px;">
+                        <img src="images/23.jpg" class="card-img h-100" alt="..." style="border-radius: 20px;">
+                        <div class="card-img-overlay h-100"
+                            style="background-color: rgba(43, 43, 43, 0.664);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(230, 230, 230)"><b><i>All Thanks
+                                        And Appreciation</i></b></h5>
+                            <p class="card-text" style="color: rgb(230, 230, 230)">🕔 June 22, 2023</p>
+                            <img src="images/23.jpg" alt="..."
+                                class="rounded-pill border border-2 border-white position-absolute"
+                                style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;" />
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 1rem;">Eng.Salem Mohamed</p>
+                                <p class="mb-0 fst-italic" style="font-size: 0.9rem;">Director Of UI/UX</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-3 col-8">
+                    <div class="card bg-dark text-white custom-card" style="height: 250px;border-radius: 20px;">
+                        <img src="images/30.jpg" class="card-img h-100" alt="..." style="border-radius: 20px;">
+                        <div class="card-img-overlay h-100"
+                            style="background-color: rgba(43, 43, 43, 0.664);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(230, 230, 230)"><b><i>All Thanks
+                                        And
+                                        Appreciation</i></b></h5>
+                            <p class="card-text" style="color: rgb(230, 230, 230)">🕔 June 22, 2023</p>
+                            <img src="images/30.jpg" alt="..."
+                                class="rounded-pill border border-2 border-white position-absolute"
+                                style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;" />
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 1rem;">Eng. Haneen Ilady</p>
+                                <p class="mb-0 fst-italic" style="font-size: 0.9rem;">Content Creator</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-3 col-8">
+                    <div class="card bg-dark text-white custom-card" style="height: 250px;border-radius: 20px;">
+                        <img src="images/31.jpg" class="card-img h-100" alt="..." style="border-radius: 20px;">
+                        <div class="card-img-overlay h-100"
+                            style="background-color: rgba(43, 43, 43, 0.664);border-radius: 20px;">
+                            <h5 class="card-title " style="font-size:15px;color: rgb(230, 230, 230)"><b><i>All Thanks
+                                        And
+                                        Appreciation</i></b></h5>
+                            <p class="card-text" style="color: rgb(230, 230, 230)">🕔 June 22, 2023</p>
+                            <img src="images/31.jpg" alt="photo"
+                                class="rounded-pill border border-2 border-white position-absolute"
+                                style="width: 70px; height: 90px; bottom: 55px; left: 20px; object-fit: cover;" />
+                            <div style="position: absolute; bottom: 5px; left: 20px;">
+                                <p class="mb-1 fw-semibold" style="font-size: 1rem;">Eng. Huda Ahmed</p>
+                                <p class="mb-0 fst-italic" style="font-size: 0.9rem;">Web Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h3 class="text-center" style="color:slategray ;margin-top: 100px;"><b><i>Furniture News</i></b></h3>
+        <div class="container-md wider-container px-0 px-md-3" style="margin-top: 40px;">
+            <div class="card mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                        <div class="special-image special-image1 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                        <div class="special-image special-image1 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title text fs-3" style= "color: rgb(185, 140, 77);" ><b><i>Design Trends 2025</i></b></h3>
+                            <p class="card-text border-bottom d-inline-block border-4 border-secondary pb-2"
+                                style="font-size: 12px;">
+                                <b>Date: Mon. Jan 9th 2025</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                             In our showroom, creativity doesn’t stop at style alone; it extends to functionality and quality in every furniture piece. We’re always exploring the latest design trends, from modern living rooms to cozy bedrooms, to help you create a home that reflects your personality. Follow our updates to stay inspired by seasonal collections, exclusive pieces, and innovative designs crafted for comfort and elegance.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                In our showroom, creativity doesn’t stop at style alone; it extends to functionality and quality in every furniture piece. We’re always exploring the latest design trends, from modern living rooms to cozy bedrooms, to help you create a home that reflects your personality. Follow our updates to stay inspired by seasonal collections, exclusive pieces, and innovative designs crafted for comfort and elegance.
+                            </p>
+                            <a href="#"
+                                class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🎙
+                                Podcast</a>
+                            <a href="#"
+                                class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🕔
+                                43 mins</a>
+                            <a href="#"
+                                class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">▶
+                                Play
+                                Episode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2 "
+                style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px;">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                        <div class="special-image special-image2 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                        <div class="special-image special-image2 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title fs-3"style= "color: rgb(185, 140, 77);" ><b><i>Luxury Dining Experience</i></b></h3>
+                            <p class="card-text border-bottom d-inline-block border-4 border-secondary pb-2"
+                                style="font-size: 12px;">
+                                <b>Date: Tue. Feb 14th 2026</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                               Dining is not just a meal—it’s an experience. Our dining tables and chairs are designed to combine durability with style, making every family gathering or dinner party unforgettable. Explore our seasonal collections, discover limited-edition tables, and enjoy the perfect balance of elegance and practicality in your dining space.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                               Dining is not just a meal—it’s an experience. Our dining tables and chairs are designed to combine durability with style, making every family gathering or dinner party unforgettable. Explore our seasonal collections, discover limited-edition tables, and enjoy the perfect balance of elegance and practicality in your dining space.
+                            </p>
+                            <a href="#"
+                                class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🎙
+                                Podcast</a>
+                            <a href="#"
+                                class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🕔
+                                43
+                                mins</a>
+                            <a href="#"
+                                class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;" >▶
+                                Play
+                                Episode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3 w-100 px-2" style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);">
+                <div class="row g-0 h-100">
+                    <div class="col-md-4 clip-slant order-1 order-md-2 d-none d-md-block">
+                        <div class="special-image special-image3 min-vh-25 h-100"></div>
+                    </div>
+                    <div class="col-md-4 order-1 order-md-2 d-md-none d-block clip-rect">
+                        <div class="special-image special-image3 "></div>
+                    </div>
+                    <div class="col-md-8 d-flex order-2 order-md-1">
+                        <div class="card-body my-auto">
+                            <h3 class="card-title fs-3" style= "color: rgb(185, 140, 77);"><b><i>Bedroom Comfort & Style</i></b></h3>
+                            <p class="card-text border-bottom d-inline-block border-4 border-secondary pb-2" style="font-size: 12px;">
+                                <b>Date: Fri. Mar 5th 2025</b>
+                            </p>
+                            <p class="card-text fs-6 d-none d-md-block">
+                               e focus on blending comfort, style, and quality in every bedroom set. From luxurious mattresses to sophisticated storage solutions, every detail is crafted to make your space peaceful, stylish, and inviting. Stay tuned for updates on seasonal colors, new collections, and exclusive offers to elevate your bedroom.
+                            </p>
+                            <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                                e focus on blending comfort, style, and quality in every bedroom set. From luxurious mattresses to sophisticated storage solutions, every detail is crafted to make your space peaceful, stylish, and inviting. Stay tuned for updates on seasonal colors, new collections, and exclusive offers to elevate your bedroom.
+                            </p>
+                            <a href="#" class="btn  text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;" >🎙
+                                Podcast</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🕔
+                                43 mins</a>
+                            <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;" >▶
+                                Play
+                                Episode</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <div class="card mb-3 w-100 px-2 " style="box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);margin-top: 40px;">
+            <div class="row g-0 h-100">
+                <div class="col-md-4  order-1 order-md-1 d-none d-md-block clip-slant2">
+                    <div class="special-image special-image4 min-vh-25 h-100"></div>
+                </div>
+                <div class="col-md-4 order-1 order-md-1 d-md-none d-block clip-rect">
+                    <div class="special-image special-image4 "></div>
+                </div>
+                <div class="col-md-8 d-flex order-2 order-md-1">
+                    <div class="card-body my-auto">
+                        <h3 class="card-title fs-3" style= "color: rgb(185, 140, 77);" ><b><i>Living Room Inspirations</i></b></h3>
+                        <p class="card-text border-bottom d-inline-block border-4 border-secondary pb-2" style="font-size: 12px;">
+                            <b>Date: Sun. Apr 20th 2026</b>
+                        </p>
+                        <p class="card-text fs-6 d-none d-md-block">
+                          Transform your living room into a space of elegance and relaxation. Our curated furniture sets focus on comfort, style, and functionality, providing solutions for entertaining, reading, or unwinding after a long day. Follow our news to discover innovative layouts, seasonal collections, and expert tips to create a living area that truly feels like home.
+                        </p>
+                        <p class="card-text  d-md-none d-block" style="font-size: 13px;">
+                           Transform your living room into a space of elegance and relaxation. Our curated furniture sets focus on comfort, style, and functionality, providing solutions for entertaining, reading, or unwinding after a long day. Follow our news to discover innovative layouts, seasonal collections, and expert tips to create a living area that truly feels like home.
+                        </p>
+                           <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🎙
+                            Podcast</a>
+                        <a href="#" class="btn text-light d-inline-block ms-auto px-2 mt-3 special-btn me-1 fs-6" style="background: rgb(185, 140, 77); color: #e5e5e5;">🕔
+                            43
+                            mins</a>
+                        <a href="#" class="btn  text-light d-inline-block ms-auto px-2 mt-3 special-btn fs-6 " style="background: rgb(185, 140, 77); color: #e5e5e5;">▶
+                            Play
+                            Episode</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section>
+        <div class="container w-75" style="margin-top: 100px;">
+            <div class="row justify-content-center">
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2" style="width: 10rem;box-shadow: 7px 7px 10px 3px rgb(150, 150, 150);height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color:slategray ;"><b><i>Subscribe Now</i></b></h4>
+                           <img src="images/26.jpg" alt="" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class=" text-secondary d-inline-block mt-3">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: slategray;">
+                                <b><i>Subscribe Now</i></b>
+                            </h4>
+                            <img src="images/27.jpg" alt="" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class="text-secondary d-inline-block mt-3">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: slategray;">
+                                <b><i>Subscribe Now</i></b>
+                            </h4>
+                            <img src="images/28.jpg" alt="" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class="text-secondary d-inline-block mt-3">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-6 col-md-4 col-lg-3 mb-4 d-flex justify-content-center">
+                    <div class="card border-secondary special-card2"
+                        style="width: 10rem; box-shadow: 7px 7px 10px 3px rgb(150, 150, 150); height: 180px;">
+                        <div class="card-body text-center">
+                            <h4 class="card-title fs-6" style="color: slategray;">
+                                <b><i>Subscribe Now</i></b>
+                            </h4>
+                            <img src="images/29.jpg" alt="" class="img-fluid d-block mx-auto "
+                                style="width: 70px; height: 70px;margin-top: 16px; ">
+                            <a href="#" class="text-secondary d-inline-block mt-3">Go To Link</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container-fluid" style="margin-top: 100px; background-color: rgb(192, 192, 192);">
+            <br>
+            <hr>
+            <div class="container py-3 d-none d-sm-block">
+                <div class="row text-center align-items-center mb-2">
+                    <div class="col-sm-4">
+                        <img src="images/33.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:white; margin-top:10px;">
+                            <b><i>Good Company</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="images/33.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:white; margin-top:10px;">
+                            <b><i>Important Links</i></b>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <img src="images/33.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:white; margin-top:10px;">
+                            <b><i>Vision</i></b>
+                        </div>
+                    </div>
+                </div>
+                <hr style="border-color:#5a6670; margin: 8px 0;">
+                <div class="row text-center mt-2">
+                    <div class="col-sm-4">
+                        <p style="color:white; margin:2px 0;">Tel: 000-000-000</p>
+                        <p style="color:white; margin:2px 0;">Address: EGYPT</p>
+                        <p style="color:white; margin:2px 0;">Fax: 000-000-000</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="color:white; margin:2px 0;">Visit Us</p>
+                        <p style="color:white; margin:2px 0;">Take A Look</p>
+                        <p style="color:white; margin:2px 0;">Your Health Is More Important</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <p style="color:white; margin:2px 0;">Services For All</p>
+                        <p style="color:white; margin:2px 0;">Provide Best Services</p>
+                        <p style="color:white; margin:2px 0;">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <div class="container py-4 d-block d-sm-none">
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/33.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:white; margin-top:10px;">
+                            <b><i>Good Company</i></b>
+                        </div>
+                        <p style="color:white; margin-top:8px;">Tel: 000-000-000</p>
+                        <p style="color:white">Address: EGYPT</p>
+                        <p style="color:white">Fax: 000-000-000</p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/33.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:white; margin-top:10px;">
+                            <b><i>Important Links</i></b>
+                        </div>
+                        <p style="color:white; margin-top:8px;">Visit Us</p>
+                        <p style="color:white">Take A Look</p>
+                        <p style="color:white;">Your Health Is More Important</p>
+                        <hr style="border-color:#5a6670;">
+                    </div>
+                </div>
+                <div class="row text-center mb-3">
+                    <div class="col-12">
+                        <img src="images/33.jpg" alt="" style="width:100px;height:100px;">
+                        <div class="fs-5" style="color:white; margin-top:10px;">
+                            <b><i>Vision</i></b>
+                        </div>
+                        <p style="color:white; margin-top:8px;">Services For All</p>
+                        <p style="color:white">Provide Best Services</p>
+                        <p style="color:white;">You Will Be Better Than Before</p>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin:10px 0;">
+            <h5 class="text-center text-warning" style="margin: 0;">
+                <b style="color: white"> &copy; 2025 Furniture. All Rights Reserved. Designed By Eng.Tasneem Mhana</b>
+            </h5><br>
+        </div>
+        
+    </footer>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
